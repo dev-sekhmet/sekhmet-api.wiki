@@ -1,0 +1,2 @@
+* For snapshot jar create a pull request with your feature branche and add the 'snapshot_push' mabel
+* For releasejar create a a new branche call 'release/v[0-9]+.[0-9]+.[xy0-9]+' and a release will be done
